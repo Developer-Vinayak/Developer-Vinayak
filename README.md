@@ -1,18 +1,33 @@
-This is Vinayak.
-I build things.
+<div align="center">
 
-I got into coding chasing answers — how does this actually work? That question never stopped. At some point the curiosity became something more: a drive to ship, to put things out into the world that didn't exist before. There's something about seeing your code run for a stranger that nothing else quite matches.
+# Vinayak 👋
 
-I don't chase trends. I just care about building things that work — cleanly, quietly, without asking the user to think too hard.
+**ECSE '27 · ML + Agentic AI · Building AI agents & edge systems**
 
-<a href="https://x.com/VinayakMis85929" target="_blank">
-  <img align="center" src="https://cdn.simpleicons.org/x/white" alt="Vinayak on X" height="25" width="25" />
+<a href="https://www.linkedin.com/in/i-vi-nayak/">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" width="36" height="36" alt="LinkedIn"/>
+</a>
+&nbsp;
+<a href="https://x.com/YOUR_X_HANDLE">
+  <img src="https://cdn.simpleicons.org/x/ffffff" width="36" height="36" alt="X"/>
+</a>
+&nbsp;
+<a href="https://i-vi-nayak.vercel.app/">
+  <img src="https://cdn.simpleicons.org/vercel/ffffff" width="36" height="36" alt="Portfolio"/>
 </a>
 
-<div align="center">
-  <img width="200" src="https://media.giphy.com/media/TjLvoOCq9V3FkvlyZ6/giphy.gif" alt="Animated GIF" />
 </div>
 
-<p align="left">
-  <img src="https://hits.sh/github.com/Developer-Vinayak.svg?label=Profile%20views&color=0e75b6" alt="Profile views" />
-</p>
+---
+
+**Currently:** Building [Resume-JD Agent](https://github.com/Developer-Vinayak/resume-jd-agent) — RAG + LangGraph agent with tools & evals.
+
+**Learning:** LangGraph · Agent evals · Production AI
+
+**Open to:** AI Engineer / FDE Internships · India
+
+**Stack:** `Python` `FastAPI` `LangChain` `LangGraph` `RAG` `LLMs` `ESP32` `IoT` `JavaScript`
+
+**Projects:**
+- [Resume-JD Agent](https://github.com/Developer-Vinayak/resume-jd-agent) — matches resumes to JDs
+- [Pothole Detection GPS-IoT](https://github.com/Developer-Vinayak/pothole-detection-gps-iot) — IoT road damage detection
